@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin – FITNESS GYM</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">FITNESS<span>GYM</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="trial.html">Free Trial</a></li>
+    <li><a href="admin.html" class="active">Admin</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="nav-links">
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="membership.html">💳 Membership</a></li>
+    <li><a href="trial.html">🎟️ Free Trial</a></li>
+    <li><a href="admin.html">🔐 Admin</a></li>
+    <li><a href="contact.html">📞 Contact</a></li>
+  </ul>
+</div>
+
+<!-- ADMIN LOGIN -->
+<div class="admin-login" id="adminLogin" style="display:flex">
+  <div class="admin-login-card">
+    <div class="admin-login-icon">🔐</div>
+    <h2>Admin Login</h2>
+    <p>Enter the admin password to access the dashboard</p>
+    <div class="form-group" style="text-align:left">
+      <label class="form-label">Password</label>
+      <input class="form-control" id="adminPass" type="password" placeholder="Enter admin password"/>
+    </div>
+    <div id="loginError" style="display:none;color:#f87171;font-size:14px;font-weight:600;margin-bottom:16px"></div>
+    <button class="btn btn-primary" style="width:100%" onclick="checkAdminLogin()">🔓 Login</button>
+    <p style="margin-top:16px;font-size:13px;color:var(--text2)">Back to <a href="index.html" style="color:var(--accent)">Home</a></p>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="admin-dashboard" id="adminDashboard" style="display:none">
+
+  <!-- DASHBOARD TOP BAR -->
+  <div style="background:var(--card);border-bottom:1px solid var(--border);padding:12px 20px;margin-top:64px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
+    <div style="font-family:'Bebas Neue',cursive;font-size:22px;letter-spacing:2px;color:var(--accent)">
+      🏋️ GYM DASHBOARD
+    </div>
+    <button class="btn btn-outline btn-sm" onclick="adminLogout()">🚪 Logout</button>
+  </div>
+
+  <div style="max-width:1200px;margin:0 auto;padding:24px 20px 120px">
+
+    <!-- STATS -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Members</div>
+        <div class="stat-value" id="statTotal">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Members</div>
+        <div class="stat-value" id="statActive" style="color:#4ade80">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Revenue</div>
+        <div class="stat-value" id="statRevenue">₹0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Trial Requests</div>
+        <div class="stat-value" id="statTrials" style="color:#fb923c">0</div>
+      </div>
+    </div>
+
+    <!-- ADD MEMBER -->
+    <div class="admin-section">
+      <div class="admin-section-title">➕ Add New Member</div>
+      <div class="add-member-form">
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label">Name *</label>
+          <input class="form-control" id="mName" type="text" placeholder="Full name"/>
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label">Phone *</label>
+          <input class="form-control" id="mPhone" type="tel" placeholder="Phone number"/>
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label">Plan *</label>
+          <select class="form-control" id="mPlan">
+            <option value="">-- Plan --</option>
+            <option value="Monthly">Monthly – ₹999</option>
+            <option value="Quarterly">Quarterly – ₹2499</option>
+            <option value="Yearly">Yearly – ₹8999</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" style="visibility:hidden">Add</label>
+          <button class="btn btn-primary" onclick="addMember()">➕ Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEMBERS TABLE -->
+    <div class="admin-section">
+      <div class="admin-section-title">👥 All Members</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Phone</th>
+              <th>Plan</th>
+              <th>Start Date</th>
+              <th>Expiry Date</th>
+              <th>Status</th>
+              <th>Amount</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="memberTableBody">
+            <tr><td colspan="8" style="text-align:center;padding:32px;color:var(--text2)">No members yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TRIAL REQUESTS TABLE -->
+    <div class="admin-section">
+      <div class="admin-section-title">🎟️ Trial Requests</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Phone</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Source</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="trialTableBody">
+            <tr><td colspan="6" style="text-align:center;padding:32px;color:var(--text2)">No trial requests yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

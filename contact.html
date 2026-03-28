@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – FITNESS GYM</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">FITNESS<span>GYM</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="trial.html">Free Trial</a></li>
+    <li><a href="admin.html">Admin</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="nav-links">
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="membership.html">💳 Membership</a></li>
+    <li><a href="trial.html">🎟️ Free Trial</a></li>
+    <li><a href="admin.html">🔐 Admin</a></li>
+    <li><a href="contact.html">📞 Contact</a></li>
+  </ul>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="section-label">Get In Touch</div>
+  <h1 class="section-title">Contact Us</h1>
+  <p class="section-sub">We'd love to hear from you. Reach out anytime!</p>
+</div>
+
+<!-- CONTACT CONTENT -->
+<section style="padding-top:20px">
+  <div class="contact-grid">
+
+    <!-- LEFT: INFO -->
+    <div style="display:flex;flex-direction:column;gap:20px">
+
+      <!-- ADDRESS + QUICK ACTIONS -->
+      <div class="contact-info-card">
+        <h3>📍 Find Us</h3>
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div>
+            <div class="info-label">Address</div>
+            <div class="info-value">Bypass Road, Vaniyambadi,<br/>Tirupattur District,<br/>Tamil Nadu – 635751</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-outline btn-sm" onclick="copyAddress()">📋 Copy Address</button>
+          <button class="btn btn-primary btn-sm" onclick="openMaps()">🗺️ Open in Maps</button>
+        </div>
+      </div>
+
+      <!-- PHONE & WHATSAPP -->
+      <div class="contact-info-card">
+        <h3>📞 Call & Chat</h3>
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div>
+            <div class="info-label">Phone</div>
+            <div class="info-value"><a href="tel:+919043487781">90434 87781</a></div>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">💬</span>
+          <div>
+            <div class="info-label">WhatsApp</div>
+            <div class="info-value"><a href="https://wa.me/919043487781" target="_blank">90434 87781</a></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="tel:+919043487781" class="btn btn-outline btn-sm">📞 Call Now</a>
+          <a href="https://wa.me/919043487781" target="_blank" class="btn btn-primary btn-sm">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- HOURS -->
+      <div class="contact-info-card">
+        <h3>⏰ Working Hours</h3>
+        <div class="info-item">
+          <span class="info-icon">📅</span>
+          <div>
+            <div class="info-label">Monday – Saturday</div>
+            <div class="info-value">6:00 AM – 10:00 PM</div>
+          </div>
+        </div>
+        <div class="info-item" style="border-bottom:none;margin-bottom:0;padding-bottom:0">
+          <span class="info-icon">🌅</span>
+          <div>
+            <div class="info-label">Sunday</div>
+            <div class="info-value">8:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: CONTACT FORM -->
+    <div class="contact-form-card">
+      <h3>✉️ Send Us a Message</h3>
+      <p style="color:var(--text2);font-size:14px;margin-bottom:24px;font-weight:400">Fill the form below and we'll reply via WhatsApp instantly!</p>
+
+      <div class="form-group">
+        <label class="form-label">Your Name *</label>
+        <input class="form-control" id="cName" type="text" placeholder="Enter your name"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input class="form-control" id="cEmail" type="email" placeholder="Enter your email (optional)"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message *</label>
+        <textarea class="form-control" id="cMessage" placeholder="Write your message here..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="sendContactMessage()">
+        💬 Send via WhatsApp
+      </button>
+      <div class="success-msg" id="contactSuccess">✅ Opening WhatsApp with your message!</div>
+
+      <!-- QUICK LINKS -->
+      <div style="margin-top:28px;padding-top:24px;border-top:1px solid var(--border)">
+        <p style="font-size:13px;color:var(--text2);margin-bottom:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase">Quick Actions</p>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <a href="membership.html" class="btn btn-outline" style="justify-content:flex-start;gap:12px">
+            💳 View Membership Plans
+          </a>
+          <a href="trial.html" class="btn btn-outline" style="justify-content:flex-start;gap:12px">
+            🎟️ Book Free Trial
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">FITNESS<span>GYM</span></div>
+      <p>Your ultimate fitness destination in Vaniyambadi.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="trial.html">Free Trial</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+919043487781">📞 90434 87781</a></li>
+        <li><a href="https://wa.me/919043487781" target="_blank">💬 WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 FITNESS GYM, Vaniyambadi</p></div>
+</footer>
+
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bar">
+  <div class="mobile-bar-inner">
+    <a href="index.html"><span class="mobile-bar-icon">🏠</span>Home</a>
+    <a href="membership.html" class="btn-bar"><span class="mobile-bar-icon">💳</span>Join</a>
+    <a href="trial.html"><span class="mobile-bar-icon">🎟️</span>Trial</a>
+    <a href="tel:+919043487781"><span class="mobile-bar-icon">📞</span>Call</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

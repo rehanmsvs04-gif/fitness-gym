@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FITNESS GYM – Transform Your Body</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">FITNESS<span>GYM</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="membership.html">Membership</a></li>
+    <li><a href="trial.html">Free Trial</a></li>
+    <li><a href="admin.html">Admin</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul class="nav-links">
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="membership.html">💳 Membership</a></li>
+    <li><a href="trial.html">🎟️ Free Trial</a></li>
+    <li><a href="admin.html">🔐 Admin</a></li>
+    <li><a href="contact.html">📞 Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">💪 No. 1 Gym in Vaniyambadi</div>
+    <h1>FITNESS<br><span class="highlight">GYM</span></h1>
+    <p class="hero-sub">Transform Your Body · Build Your Strength · Elevate Your Life</p>
+    <div class="hero-buttons">
+      <button class="btn btn-primary" onclick="location.href='membership.html'">🏋️ Join Now</button>
+      <button class="btn btn-outline" onclick="location.href='trial.html'">🎟️ Free Trial</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">500+</div><div class="lbl">Members</div></div>
+      <div class="hero-stat"><div class="num">3+</div><div class="lbl">Expert Trainers</div></div>
+      <div class="hero-stat"><div class="num">4+</div><div class="lbl">Classes</div></div>
+      <div class="hero-stat"><div class="num">5yr</div><div class="lbl">Experience</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section class="facilities">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">World-Class Facilities</h2>
+      <p class="section-sub">Everything you need to crush your fitness goals</p>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <span class="card-icon">🏋️</span>
+        <h3>Modern Equipment</h3>
+        <p>State-of-the-art machines and free weights for every muscle group and fitness level.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💪</span>
+        <h3>Expert Trainers</h3>
+        <p>Certified personal trainers dedicated to guiding your transformation journey.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">⏰</span>
+        <h3>Flexible Hours</h3>
+        <p>Open 6 AM to 10 PM on weekdays so you can train on your own schedule.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📋</span>
+        <h3>Personalized Plans</h3>
+        <p>Custom workout and diet plans tailored to your unique body and goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Our Classes</div>
+      <h2 class="section-title">Train Your Way</h2>
+      <p class="section-sub">Choose from a variety of fitness classes for all levels</p>
+    </div>
+    <div class="grid-4">
+      <div class="class-card">
+        <span class="class-emoji">🏋️</span>
+        <h3>Strength Training</h3>
+        <p>Build muscle and boost metabolism with guided weight training sessions.</p>
+      </div>
+      <div class="class-card">
+        <span class="class-emoji">🧘</span>
+        <h3>Yoga</h3>
+        <p>Improve flexibility, balance and mindfulness with expert yoga sessions.</p>
+      </div>
+      <div class="class-card">
+        <span class="class-emoji">🔥</span>
+        <h3>HIIT</h3>
+        <p>High-intensity interval training to burn fat fast and boost endurance.</p>
+      </div>
+      <div class="class-card">
+        <span class="class-emoji">💃</span>
+        <h3>Zumba</h3>
+        <p>Fun dance-based cardio workout that doesn't feel like exercise at all!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section style="background:var(--card)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Meet the Team</div>
+      <h2 class="section-title">Expert Trainers</h2>
+      <p class="section-sub">Professional trainers committed to your success</p>
+    </div>
+    <div class="grid-3">
+      <div class="trainer-card">
+        <!-- <div class="trainer-avatar">💪</div> -->
+         <img src="images/rajesh.jpg" class="trainer-avatar" style="object-fit:cover"/>
+        <h3>Rajesh Kumar</h3>
+        <div class="trainer-role">Strength & Conditioning</div>
+        <p>8+ years of experience in powerlifting and body transformation. Certified strength coach.</p>
+      </div>
+      <div class="trainer-card">
+        <!-- <div class="trainer-avatar">🧘</div> -->
+         <img src="images/priya.jpg" class="trainer-avatar" style="object-fit:cover"/>
+        <h3>Priya Sharma</h3>
+        <div class="trainer-role">Yoga & Flexibility</div>
+        <p>Certified yoga instructor with expertise in Hatha and Vinyasa flow for all levels.</p>
+      </div>
+      <div class="trainer-card">
+        <!-- <div class="trainer-avatar">🔥</div> -->
+         <img src="images/arun.jpg" class="trainer-avatar" style="object-fit:cover"/>
+        <h3>Arun Selvam</h3>
+        <div class="trainer-role">HIIT & Cardio</div>
+        <p>Former athlete and HIIT specialist focused on fat loss and cardiovascular fitness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">Success Stories</div>
+      <h2 class="section-title">What Members Say</h2>
+    </div>
+    <div class="grid-2">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"I lost 12 kg in 4 months with the help of trainers at FITNESS GYM. The personalized plan and constant motivation made all the difference. Best gym in Vaniyambadi!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👨</div>
+          <div>
+            <div class="author-name">Mohammed Farhan</div>
+            <div class="author-since">Member since 2023</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"The yoga classes with Priya have completely transformed my posture and stress levels. The gym is clean, well-equipped and the staff is incredibly supportive!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">👩</div>
+          <div>
+            <div class="author-name">Kavitha Rajan</div>
+            <div class="author-since">Member since 2022</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="text-align:center;background:radial-gradient(ellipse at 50% 50%,rgba(255,107,53,0.12) 0%,transparent 70%)">
+  <div class="container">
+    <div class="section-label">Start Today</div>
+    <h2 class="section-title" style="margin-bottom:16px">Ready to Transform?</h2>
+    <p class="section-sub" style="margin-bottom:36px">Join 500+ members who have already started their journey</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      <button class="btn btn-primary" onclick="location.href='membership.html'">🏋️ View Plans</button>
+      <button class="btn btn-outline" onclick="location.href='trial.html'">🎟️ Try Free First</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">FITNESS<span>GYM</span></div>
+      <p>Your ultimate fitness destination in Vaniyambadi. We are committed to helping you achieve your health and fitness goals.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="trial.html">Free Trial</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+919043487781">📞 90434 87781</a></li>
+        <li><a href="https://wa.me/919043487781" target="_blank">💬 WhatsApp</a></li>
+        <li><a href="contact.html">📍 Bypass Road, Vaniyambadi</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 FITNESS GYM, Vaniyambadi · All Rights Reserved</p>
+  </div>
+</footer>
+
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bar">
+  <div class="mobile-bar-inner">
+    <a href="index.html" class="active">
+      <span class="mobile-bar-icon">🏠</span>Home
+    </a>
+    <a href="membership.html" class="btn-bar">
+      <span class="mobile-bar-icon">💳</span>Join
+    </a>
+    <a href="trial.html">
+      <span class="mobile-bar-icon">🎟️</span>Trial
+    </a>
+    <a href="tel:+919043487781">
+      <span class="mobile-bar-icon">📞</span>Call
+    </a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
